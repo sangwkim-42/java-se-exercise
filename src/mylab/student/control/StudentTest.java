@@ -17,7 +17,7 @@ public class StudentTest {
 			System.out.println("==============================================");
 
 			System.out.println("< Grade 변경 >");
-			st.setGrade(6);	
+			st.setGrade(5);	
 			System.out.println(st.getName() + "의 학년이 " + st.getGrade() + "로 변경됨.");
 		} catch(InvalidGradeException e) {
 			System.err.println("Error: " + e.getMessage());
